@@ -37,9 +37,9 @@
     "branch" : "master",
     "commit" : 
     {
-      "date" : "2026-05-21 10:34:48 -0400",
-      "hash" : "2fbed9362422dad4f7850eb6c5d9b1f8bff7c71a",
-      "title" : "Fix CRLF line endings in test_permissions_all.py"
+      "date" : "2026-12-15 16:39:40 -0500",
+      "hash" : "f21785ac6ba3df7131be4a8ba4d279bf5f72bd61",
+      "title" : "Fix GitHub Actions to use Ubuntu 24.04"
     }
   },
   "type" : "branch",
